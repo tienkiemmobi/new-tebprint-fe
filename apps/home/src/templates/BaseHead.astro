@@ -1,7 +1,7 @@
 ---
 import 'ui/css/globals.css';
 
-import ViewTransitions from 'astro/components/ViewTransitions.astro';
+import { ClientRouter } from 'astro:transitions';
 import type { BaseProps } from 'shared';
 import { Wrapper } from 'ui';
 
@@ -35,7 +35,7 @@ const productResponse = await productService.getProducts();
 
     <link rel="icon" type="image/x-icon" href="/favicon.ico" />
 
-    {IS_VIEW_TRANSITIONS_ENABLED && <ViewTransitions />}
+    {IS_VIEW_TRANSITIONS_ENABLED && <ClientRouter />}
   </head>
   <body class="overflow-y-hidden">
     <Wrapper>

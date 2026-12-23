@@ -3,7 +3,7 @@ import react from '@astrojs/react';
 import tailwind from '@astrojs/tailwind';
 import sitemap from '@astrojs/sitemap';
 import robotsTxt from 'astro-robots-txt';
-import vercel from '@astrojs/vercel/serverless';
+import vercel from '@astrojs/vercel';
 import node from '@astrojs/node';
 import dotenv from 'dotenv';
 import prefetch from '@astrojs/prefetch';
@@ -33,8 +33,6 @@ export default defineConfig({
       theme: 'monokai',
     },
   },
-  assets: true,
-  viewTransitions: true,
   integrations: [
     react(),
     tailwind({ applyBaseStyles: false }),
