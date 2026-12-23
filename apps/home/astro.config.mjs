@@ -52,6 +52,9 @@ export default defineConfig({
     assets: '_acustom',
   },
   vite: {
+    server: {
+      allowedHosts: ['tebprint.com', 'duat.tebprint.com'],
+    },
     esbuild: {
       ...(!IS_DEV && { drop: ['console', 'debugger'] }),
     },
