@@ -18,7 +18,7 @@
     "_postinstall": "manypkg check",
     "prepare": "husky install"
   },
-  "packageManager": "pnpm@8.6.10",
+  "packageManager": "bun@1.5.0",
   "dependencies": {
     "@manypkg/cli": "^0.21.0",
     "@radix-ui/react-alert-dialog": "^1.0.4",
@@ -38,5 +38,9 @@
   "devDependencies": {
     "@cspell/dict-vi-vn": "^3.0.0",
     "cspell": "^8.0.0"
-  }
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
 }
